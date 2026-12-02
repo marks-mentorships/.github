@@ -25,8 +25,6 @@ I'm Mark, a senior analytics engineer. I help students and early-career people b
 
 ## Start here
 
-| | |
-|---|---|
-| [markmentorship.com](https://markmentorship.com) | What the mentorship is, who I've taught, and a 10-minute quiz to find where you're stuck |
-| [The playbook](https://github.com/MarkPhamm/Mentorships) | The guides I share with mentees: mentality, LinkedIn, GitHub, portfolio, projects, resume |
-| [LinkedIn](https://www.linkedin.com/in/minhbphamm/) | Add me with a note saying the job you want and where you're stuck |
+- [markmentorship.com](https://markmentorship.com): what the mentorship is, who I've taught, and a 10-minute quiz to find where you're stuck
+- [The playbook](https://github.com/MarkPhamm/Mentorships): the guides I share with mentees on mentality, LinkedIn, GitHub, portfolio, projects and resume
+- [LinkedIn](https://www.linkedin.com/in/minhbphamm/): add me with a note saying the job you want and where you're stuck
