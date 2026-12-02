@@ -7,7 +7,7 @@
 <p align="center">
   1:1 mentorship to land your first data job: data analyst, analytics engineer, data engineer.<br/>
   <a href="https://markmentorship.com"><b>markmentorship.com</b></a> ·
-  <a href="https://github.com/MarkPhamm/Mentorships">the playbook</a> ·
+  <a href="https://github.com/marks-mentorships/Mentorships">the playbook</a> ·
   <a href="https://aehandbook.substack.com/">substack</a> ·
   <a href="https://www.linkedin.com/in/minhbphamm/">add me on LinkedIn</a>
 </p>
@@ -44,7 +44,7 @@ In the final round for my data engineering internship at Lazard, I was up agains
 
 So how did I get the same offer? Not the school. I studied exactly the tech stack they used, networked with people on the team before the interview, and spent two days studying Snowflake non-stop.
 
-**You won't out-school them. You can out-prepare them.** [Read the full story in the playbook →](https://github.com/MarkPhamm/Mentorships/tree/main/mentality/4-competitive-advantage)
+**You won't out-school them. You can out-prepare them.** [Read the full story in the playbook →](https://github.com/marks-mentorships/Mentorships/tree/main/mentality/4-competitive-advantage)
 
 ## people I've taught
 
@@ -141,7 +141,7 @@ Students and early-career people aiming at one of three tracks. You don't need e
 
 Everything comes back to two questions. **The copy-paste test:** could 1,000 other candidates paste this line unchanged? **The only-me test:** what is true about you that isn't true about them?
 
-The whole [playbook](https://github.com/MarkPhamm/Mentorships) is public: [mentality](https://github.com/MarkPhamm/Mentorships/tree/main/mentality) · [LinkedIn](https://github.com/MarkPhamm/Mentorships/tree/main/linkedin) · [GitHub](https://github.com/MarkPhamm/Mentorships/tree/main/github) · [portfolio](https://github.com/MarkPhamm/Mentorships/tree/main/portfolio) · [resume](https://github.com/MarkPhamm/Mentorships/tree/main/resume) · [data stack](https://github.com/MarkPhamm/Mentorships/tree/main/data-stack) · [projects](https://github.com/MarkPhamm/Mentorships/tree/main/projects). The mentorship is where we apply it to you.
+The whole [playbook](https://github.com/marks-mentorships/Mentorships) is public: [mentality](https://github.com/marks-mentorships/Mentorships/tree/main/mentality) · [LinkedIn](https://github.com/marks-mentorships/Mentorships/tree/main/linkedin) · [GitHub](https://github.com/marks-mentorships/Mentorships/tree/main/github) · [portfolio](https://github.com/marks-mentorships/Mentorships/tree/main/portfolio) · [resume](https://github.com/marks-mentorships/Mentorships/tree/main/resume) · [data stack](https://github.com/marks-mentorships/Mentorships/tree/main/data-stack) · [projects](https://github.com/marks-mentorships/Mentorships/tree/main/projects). The mentorship is where we apply it to you.
 
 ## things I built that you can use today
 
