@@ -21,9 +21,9 @@ I'm Mark, a senior analytics engineer. I help students and early-career people b
 <table>
   <tr>
     <td align="center"><h3>1,000+</h3>SQL problems solved</td>
-    <td align="center"><h3>5,357</h3>GitHub contributions in a year</td>
+    <td align="center"><h3>5,653</h3>GitHub contributions in a year</td>
     <td align="center"><h3>110,000+</h3>members in <a href="https://www.facebook.com/groups/xomdata">Xóm Data</a>, which I moderate</td>
-    <td align="center"><h3>2,700+</h3>downloads a month of <a href="https://qdbd.dev/demo/">qdbd</a>, a tool I built</td>
+    <td align="center"><h3>2,200+</h3>downloads a month of <a href="https://qdbd.dev/demo/">qdbd</a>, a tool I built</td>
   </tr>
 </table>
 
