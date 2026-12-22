@@ -1,0 +1,40 @@
+name: course-ci
+
+on:
+  workflow_call:
+    inputs:
+      python-version:
+        type: string
+        default: '3.11'
+      test-path:
+        type: string
+        default: tests
+      pytest-args:
+        type: string
+        default: '-q'
+      run-lint:
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # setup-uv publishes no major tag after v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: ${{ inputs.python-version }}
+      - run: uv sync
+      # env, not inline, so inputs cannot inject shell; args split on spaces, quotes are not parsed
+      - run: |
+          # shellcheck disable=SC2086
+          uv run pytest $PYTEST_ARGS "$TEST_PATH"
+        env:
+          PYTEST_ARGS: ${{ inputs.pytest-args }}
+          TEST_PATH: ${{ inputs.test-path }}
+      - if: inputs.run-lint
+        run: uv run python -m learn_engine lint .
