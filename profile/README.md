@@ -146,7 +146,7 @@ The whole [playbook](https://github.com/marks-mentorships/Mentorships) is public
 
 ## the courses
 
-17 courses you work through in your terminal, listed on [marklearndata.com](https://marklearndata.com/courses/). 14 are open repos here; 3 are private, for mentees.
+17 courses you work through in your terminal, listed on [marklearndata.com](https://marklearndata.com/courses/). 8 are open repos here; 9 are private, for mentees.
 
 | # | course | what it teaches | lessons / exercises | repo |
 |---|---|---|---|---|
@@ -156,17 +156,17 @@ The whole [playbook](https://github.com/marks-mentorships/Mentorships) is public
 | 4 | [Python for data](https://marklearndata.com/courses/#python) | cleaning data, pandas, APIs, tests | 21 / 37 | [learn_python](https://github.com/marks-mentorships/learn_python) |
 | 5 | [Docker](https://marklearndata.com/courses/#docker) | images, volumes, Compose | 20 / 38 | [learn_docker](https://github.com/marks-mentorships/learn_docker) |
 | 6 | [dbt](https://marklearndata.com/courses/#dbt) | models, tests, snapshots, macros | 16 / 37 | private, for mentees |
-| 7 | [Snowflake](https://marklearndata.com/courses/#snowflake) | loading, roles, cost, performance | 62 / 59 | [learn_snowflake](https://github.com/marks-mentorships/learn_snowflake) |
+| 7 | [Snowflake](https://marklearndata.com/courses/#snowflake) | loading, roles, cost, performance | 62 / 59 | private, for mentees |
 | 8 | [Ingestion](https://marklearndata.com/courses/#ingestion) | files and APIs into DuckDB, retries, incremental loads | 19 / 37 | [learn_ingestion](https://github.com/marks-mentorships/learn_ingestion) |
 | 9 | [Data modeling](https://marklearndata.com/courses/#data-modeling) | facts, dimensions, star schemas, history | 20 / 36 | [learn_data_modeling](https://github.com/marks-mentorships/learn_data_modeling) |
 | 10 | [Dashboards and metrics](https://marklearndata.com/courses/#dashboards) | metrics, charts, Streamlit | 19 / 34 | [learn_dashboards](https://github.com/marks-mentorships/learn_dashboards) |
 | 11 | [Airflow](https://marklearndata.com/courses/#airflow) | DAGs, scheduling, production patterns | 10 / 32 | private, for mentees |
 | 12 | [Spark](https://marklearndata.com/courses/#spark) | partitions, query plans, joins, tuning | 10 / 35 | private, for mentees |
-| 13 | [Streaming](https://marklearndata.com/courses/#streaming) | Kafka protocol on Redpanda, offsets, late data | 20 / 36 | [learn_streaming](https://github.com/marks-mentorships/learn_streaming) |
-| 14 | [Terraform](https://marklearndata.com/courses/#terraform) | plans, state, modules, on LocalStack | 19 / 37 | [learn_terraform](https://github.com/marks-mentorships/learn_terraform) |
-| 15 | [CI/CD](https://marklearndata.com/courses/#cicd) | linting, tests, GitHub Actions, safe deploys | 20 / 37 | [learn_cicd](https://github.com/marks-mentorships/learn_cicd) |
-| 16 | [AI agents](https://marklearndata.com/courses/#ai-agents) | coding agents on data, then build a small one | 23 / 21 | [learn_ai_agents](https://github.com/marks-mentorships/learn_ai_agents) |
-| 17 | [Capstone](https://marklearndata.com/courses/#capstone) | one stack from a booking API to a dashboard | 20 / 40 | [learn_capstone](https://github.com/marks-mentorships/learn_capstone) |
+| 13 | [Streaming](https://marklearndata.com/courses/#streaming) | Kafka protocol on Redpanda, offsets, late data | 20 / 36 | private, for mentees |
+| 14 | [Terraform](https://marklearndata.com/courses/#terraform) | plans, state, modules, on LocalStack | 19 / 37 | private, for mentees |
+| 15 | [CI/CD](https://marklearndata.com/courses/#cicd) | linting, tests, GitHub Actions, safe deploys | 20 / 37 | private, for mentees |
+| 16 | [AI agents](https://marklearndata.com/courses/#ai-agents) | coding agents on data, then build a small one | 23 / 21 | private, for mentees |
+| 17 | [Capstone](https://marklearndata.com/courses/#capstone) | one stack from a booking API to a dashboard | 20 / 40 | private, for mentees |
 
 Also on the site: [comics](https://marklearndata.com/comics/) · [cheat sheets](https://marklearndata.com/cheatsheets/) · [glossary](https://marklearndata.com/glossary/). Also open: [eda_template](https://github.com/marks-mentorships/eda_template), a notebook template for exploring a dataset, and [learn_engine](https://github.com/marks-mentorships/learn_engine), the engine the courses share.
 
