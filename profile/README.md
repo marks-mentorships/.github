@@ -10,6 +10,7 @@
   <a href="https://github.com/marks-mentorships/Mentorships">the playbook</a> ·
   <a href="https://marklearndata.com/">courses</a> ·
   <a href="https://aehandbook.substack.com/">substack</a> ·
+  <a href="https://www.youtube.com/@MarkLearnData">youtube</a> ·
   <a href="https://www.linkedin.com/in/minhbphamm/">add me on LinkedIn</a>
 </p>
 
